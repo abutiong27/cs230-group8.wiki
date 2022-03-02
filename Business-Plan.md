@@ -6,7 +6,7 @@
 [insert info here]
 
 
-# Teams
+# Team
 [insert info here]
 
 
