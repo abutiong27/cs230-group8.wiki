@@ -1,35 +1,65 @@
 # Vision Statement
-[insert info here]
+To be the simplest, most effective safeguard for your online privacy
 
 
 # External Opportunities
-[insert info here]
+We can connect with security cameras, giving a combination of both real-life and online security. Or we can work with trusted VPN clients such as ExpressVPN and ProtonVPN to keep our privacy that has been restored to stay that way.
 
 
 # Team
 
-ALFREDO BUTIONG	
+## ALFREDO BUTIONG	
 
 Alfredo is a co-founder of MyView. He is currently studying Computer Science at California  State University, East Bay with an emphasis in Web Development. Throughout his previous experiences with technology-related work, he has shown the ability to be a dependable colleague, providing an effective and detail-oriented approach to carrying out tasks. As a member of the MyView team, Alfredo plans to use his skills and positive attitude to help ensure the privacy and safety of people’s personal data.
 
-ALIS 
+## ALIS GHIMIRE
 
 Alis is a co-founder of MyView, a search engine for personal data and cookies. He is a passionate young individual pursuing a computer science degree at Cal State East Bay. Before joining MyView, Alis worked on many technology-related projects, where he has shown his skill and knowledge. As a founding member of MyView, Alis is committed to providing excellent service with his previous experience to outperform the company's goal. 
 
-TATIANA
+## TATIANA GHELFI
 
-Tatiana is a co-founder of MyView. She is currently completing her B.S. in Computer Science at CSU East Bay. She brings her previous experience ranging from management, trauma coaching, and sales to the team. Her body of work has shown her the value of varied communication and the power of curiosity, as well as the pitfalls of curiosity left unchecked. Her goal is to balance curiosity with security.
+Tatiana is a co-founder of MyView. She is currently completing her B.S. in Computer Science at CSU East Bay. She brings her previous experience ranging from management, trauma coaching, and sales to the team. Her body of work has shown her the value of varied communication and the power of curiosity in the creation and expansion of goals. Her motivation is curiosity balanced with security.
 
-TRUNG
+## TRUNG HOANG
 
 Trung is a co-founder of MyView. Before finding MyView, he attended Cal State East Bay studying Computer Science but switched to Economics after two years. He is quiet, but hard-working, and brings in knowledge of both marketing and development. Trung now works with the other co-founders of MyView, using his skills to bring light to newcomers and make sure that individuals stay individuals.
 
 
 
 # Strategy
-[insert info here]
+Emphasizing the absolute importance of being clear and open to users while being transparent in both deed and words -- actions and advertising.
+
+## OKRS
+
+### Objective 1: Build a trustworthy security system for all connections and personal information
+Key Result 1: Build a security framework to prevent unauthorized access
+Key Result 2: Build automated access and safety checks every day/week to ensure safety
+Key Result 3: Build triple-verified profiles with specified access to each individual's information with safeguards
+
+### Objective 2: Gain legal permissions and access from 40% of all major online companies to access images
+Key Result 1: Draft multiple versions of contracts to propose to major companies for varying levels of access (image, video, names, etc.)
+Key Result 2: Establish ongoing access with one major company each month
+Key Result 3: Build in safeguards to prevent unauthorized/ongoing access from partnered companies and cross-contamination between companies
+
+### Objective 3: Give personal information control back to the users (Increase specificity later)
+Key Result 1: Store and release checks to stay transparent with users
+Key Result 2: Build a page to show collected data allowing users the right to see and delete their data
+Key Result 3: Build a simple, user-friendly application with maximum security safeguards
+Key Result 4: Make a formal launch/release to the public
+Key Result 5: Allow and encourage users to provide and utilize feedback to continually improve the system and company
+
+### Objective 4: Build levels of subscriptions to address different needs among users
+Key Result 1: Set up multiple subscription plans of varying prices and clearly explain different features between each plan
+Key Result 2: Advertise with similarly focused companies and organizations
+Key Result 3: Get our first 10 subscriptions within one month of advertising
+
+### Objective 5: Earn a profit to enable the successful maintenance and expansion of the company while paying a sustainable income for the team
+Key Result 1: Determine what a standard monthly profit for the company is and how many team members it can support
+Key Result 2: Develop an effective and strategic yearly hiring plan based on profits and projections
+Key Result 3: Be able to hire 10 employees to maintain safety, update personal  information, and upgrade the system
+
 
 
 # Slogan
 
-"The clearest view is yours."
+### "The clearest view is yours."
