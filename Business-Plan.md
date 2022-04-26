@@ -16,20 +16,33 @@ We intend to connect with web-connected security cameras, giving a combination o
 
 # Team
 
-## Alfredo Butiong	
+<img src="https://github.com/abutiong27/cs230-group8/blob/main/wiki_images/alfredo_butiong.jpg" width="208" height="291" />
+
+### Alfredo Butiong	
 
 Alfredo is a co-founder of MyView. He is currently studying Computer Science at California State University, East Bay with an emphasis in Web Development. Throughout his previous experiences with technology-related work, he has shown the ability to be a dependable colleague, providing an effective and detail-oriented approach to carrying out tasks. As a member of the MyView team, Alfredo plans to use his skills and positive attitude to help ensure the privacy and safety of people’s personal data.
 
+***
 
-## Alis Ghimire
+<img src="https://github.com/abutiong27/cs230-group8/blob/main/wiki_images/alis_ghimire.jpg" width="208" height="291" />
+
+### Alis Ghimire
 
 Alis is a co-founder of MyView, a search engine for personal data and cookies. He is a passionate young individual pursuing a computer science degree at California State University, East Bay. Before joining MyView, Alis worked on many technology-related projects, where he has shown his skill and knowledge. As a founding member of MyView, Alis is committed to providing excellent service with his previous experience to outperform the company's goal. 
 
-## Tatiana Ghelfi
+***
+
+<img src="https://github.com/abutiong27/cs230-group8/blob/main/wiki_images/tatiana_ghelfi.jpg" width="208" height="291" />
+
+### Tatiana Ghelfi
 
 Tatiana is a co-founder of MyView. She is currently completing her B.S. in Computer Science at California State University, East Bay. She brings her previous experience ranging from management, trauma coaching, and sales to the team. Her body of work has shown her the value of varied communication and the power of curiosity in the creation and expansion of goals. Her motivation is curiosity balanced with security.
 
-## Trung Hoang
+***
+
+<img src="https://github.com/abutiong27/cs230-group8/blob/main/wiki_images/trung_hoang.jpg" width="208" height="291" />
+
+### Trung Hoang
 
 Trung is a co-founder of MyView. Before finding MyView, he attended California State University, East Bay studying Computer Science but switched to Economics after two years. He is quiet, but hard-working, and brings in knowledge of both marketing and development. Trung now works with the other co-founders of MyView, using his skills to bring light to newcomers and make sure that individuals stay individuals.
 
