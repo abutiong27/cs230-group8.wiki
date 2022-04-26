@@ -1,9 +1,17 @@
+# Company Name
+## MyView
+
+# Slogan
+
+### "The clearest view is yours."
+
+
 # Vision Statement
 To be the simplest, most effective safeguard for your online privacy
 
 
 # External Opportunities
-We can connect with security cameras, giving a combination of both real-life and online security. Or we can work with trusted VPN clients such as ExpressVPN and ProtonVPN to keep our privacy that has been restored to stay that way.
+We intend to connect with web-connected security cameras, giving a combination of both real-life and online security. Or we can work with trusted VPN clients such as ExpressVPN and ProtonVPN to keep our privacy that has been restored to stay that way.
 
 
 # Team
@@ -58,8 +66,7 @@ Key Result 1: Determine what a standard monthly profit for the company is and ho
 Key Result 2: Develop an effective and strategic yearly hiring plan based on profits and projections
 Key Result 3: Be able to hire 10 employees to maintain safety, update personal  information, and upgrade the system
 
-
-
-# Slogan
-
-### "The clearest view is yours."
+# A Comparative Case
+Along a similar vein, LifeLock offers its clients credit identity protection. In its advertising, it consistently makes promises and guarantees that are not feasible and inaccurate, causing a lawsuit to be filed against them:
+https://medium.com/golden-data/case-study-lifelock-100m-fine-3d951dce2e30
+This further supports our drive to be as transparent and clear with all of our clients regarding what is gathered, how it is managed, and when it is accessed and used. 
