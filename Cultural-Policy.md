@@ -16,7 +16,7 @@ d. Authenticity
 
 # Motivation
 
-MyView motivates so many young entrepreneurs to find their dream. This company is not just a company but also the motivation for many brilliant minds out there who are struggling to start their journey.
+A mindset and a place where the standards of safety foster creativity and openness.
 
 
 # Summary
