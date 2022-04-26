@@ -11,7 +11,7 @@ To be the simplest, most effective safeguard for your online privacy
 
 
 # External Opportunities
-We intend to connect with web-connected security cameras, giving a combination of both real-life and online security. Or we can work with trusted VPN clients such as ExpressVPN and ProtonVPN to keep our privacy that has been restored to stay that way.
+We intend to connect with web-connected security cameras, giving a combination of both real-life and online security. Or we can work with trusted VPN clients such as ExpressVPN and ProtonVPN to ensure our privacy stays private.
 
 
 # Team
