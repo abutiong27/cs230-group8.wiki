@@ -1,3 +1,5 @@
+
+***
 # Core Values
 Here at MyView, we respect all our employee decisions. MyView’s culture is to share the company values and those who establish them, as well as the way they interact with each other. Cultural values are very important for our company. It determines our company's future.
 
