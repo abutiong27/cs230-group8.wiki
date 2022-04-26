@@ -1,13 +1,13 @@
 # Core Items
 
 ## Transparency & Openness
-* As a company that strives to protect people’s privacy, we want to be fully open about our service. We will be transparent about the methods by which we store and use users’ data, as well as notify them about any possible outages or urgent problems within the MyView system. In addition, we will ensure the safety of people’s personal data by being clear about how it is being protected.
+As a company that strives to protect people’s privacy, we want to be fully open about our service. We will be transparent about the methods by which we store and use users’ data, as well as notify them about any possible outages or urgent problems within the MyView system. In addition, we will ensure the safety of people’s personal data by being clear about how it is being protected.
 
 ## Guarantee Effectiveness and Simplicity
-* We will create a system that people can easily use and understand, while also being as effective and efficient as possible when it comes to limiting data visibility.
+We will create a system that people can easily use and understand, while also being as effective and efficient as possible when it comes to limiting data visibility.
 
 ## Feedback Opportunities
-* User feedback is vital to the development and effectiveness of MyView. We will allow users and other important parties to provide helpful and useful feedback, which the team will use to improve our product even further.
+User feedback is vital to the development and effectiveness of MyView. We will allow users and other important parties to provide helpful and useful feedback, which the team will use to improve our product even further.
 
 # Board
 <img src="https://github.com/abutiong27/cs230-group8/blob/main/wiki_images/arlo_gilbert.jpg" width="208" height="291" />
