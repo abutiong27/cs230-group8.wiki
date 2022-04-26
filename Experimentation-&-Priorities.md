@@ -1,6 +1,17 @@
 # Experimentation
-[insert info here]
+
+Our strategy is to use the OKRs to give us goals throughout each year, up to 5, to fully create MyView. But before even starting the strategy, we have to become educated on the topic of copyright and infringement. To do this cheaply, we would have to self study and learn through books or online sources, finding reliable information. Then come together and give our thoughts so we can be on the same page. Once we know that a photo can be taken down (maybe our photos or a friend or family’s photo) and the individual grants permission, we can start going after them. It will start off easy with just a simple request of asking to take that picture off and explaining the situation. If that doesn’t work, we resort to a demand letter or copyright infringement lawsuit.
+
+To start the first OKR of security, it is not quite possible with a low budget and everyone is not the best at coding to that level, so we'll just have to skip over it when making the prototype application, but still add sections that would lead to that such as a log-in or a waitlist to check the user. 
+
+OKR two is to be able to access photos everywhere. We intend to match the photos given to us, with more photos of them found online, then taking it down if requested. To do this, we would have to contact corporations and companies that deal with data and pictures. To name a few, there is Instagram, Facebook, Snapchat, and Google. Having access is nice, but the biggest priority is to collaborate with companies like TinEye and Google, which both have the ability to reverse search an image. Once we get access to a vast pool of photos by telling them who we are, what we want to accomplish and getting a few names under our belt, it becomes easier to gather more, so we go back and ask again. Now that we know everything we planned is possible, we can begin making the app. It would just be a rough draft, nothing too extreme, and getting us a functional interface. Everything else like looks and security can be left to someone we hire later on near the release of the app or maybe from someone we make a connection with during the time and can help. 
+
+OKRs three, four, and five will not be done during the making of the prototype. Instead, we test what we have all come up with. We will find someone willing to test the product or even use one of our own photos. Then we will use reverse search, otherwise we will work through photos and data by hand. Once there is a copy that the user wishes to be taken off, we will start the request. We request that it is taken off because consent was either not given or was withdrawn by the user. In more extreme circumstances, we will send a demand letter, demanding that it be taken down or else we file a lawsuit against them. If the letter works, it's a quick success, and we will monitor that it doesn’t go back up at a later date. If not, we will follow through with a lawsuit, using any existing cases as backup and establishing a reputation for the company regarding ethical use of images. We will continue this test several more times, collecting data to ensure its reliability before moving beyond the prototype stage. 
 
 
 # Priorities
-[insert info here]
+
+1. Learning how we can take down information and images from other websites.
+2. Next is contacting major online companies to gain legal permission to access their data
+3. Build a rough draft of the app
+4. Test the product and iron out flaws 
