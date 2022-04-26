@@ -10,7 +10,6 @@
 * User feedback is vital to the development and effectiveness of MyView. We will allow users and other important parties to provide helpful and useful feedback, which the team will use to improve our product even further.
 
 # Board
-![](https://arlo.is/assets/img/arlogilbert-hirez.jpg | width=250)
 **Arlo Gilbert** [(LinkedIn)](https://www.linkedin.com/in/arlogilbert/)
 
 _CEO & Founder of Osano_
