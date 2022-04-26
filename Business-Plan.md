@@ -8,19 +8,19 @@ We can connect with security cameras, giving a combination of both real-life and
 
 # Team
 
-## ALFREDO BUTIONG	
+## Alfredo Butiong	
 
 Alfredo is a co-founder of MyView. He is currently studying Computer Science at California  State University, East Bay with an emphasis in Web Development. Throughout his previous experiences with technology-related work, he has shown the ability to be a dependable colleague, providing an effective and detail-oriented approach to carrying out tasks. As a member of the MyView team, Alfredo plans to use his skills and positive attitude to help ensure the privacy and safety of people’s personal data.
 
-## ALIS GHIMIRE
+## Alis Ghimire
 
 Alis is a co-founder of MyView, a search engine for personal data and cookies. He is a passionate young individual pursuing a computer science degree at Cal State East Bay. Before joining MyView, Alis worked on many technology-related projects, where he has shown his skill and knowledge. As a founding member of MyView, Alis is committed to providing excellent service with his previous experience to outperform the company's goal. 
 
-## TATIANA GHELFI
+## Tatiana Ghelfi
 
 Tatiana is a co-founder of MyView. She is currently completing her B.S. in Computer Science at CSU East Bay. She brings her previous experience ranging from management, trauma coaching, and sales to the team. Her body of work has shown her the value of varied communication and the power of curiosity in the creation and expansion of goals. Her motivation is curiosity balanced with security.
 
-## TRUNG HOANG
+## Trung Hoang
 
 Trung is a co-founder of MyView. Before finding MyView, he attended Cal State East Bay studying Computer Science but switched to Economics after two years. He is quiet, but hard-working, and brings in knowledge of both marketing and development. Trung now works with the other co-founders of MyView, using his skills to bring light to newcomers and make sure that individuals stay individuals.
 
@@ -29,7 +29,7 @@ Trung is a co-founder of MyView. Before finding MyView, he attended Cal State Ea
 # Strategy
 Emphasizing the absolute importance of being clear and open to users while being transparent in both deed and words -- actions and advertising.
 
-## OKRS
+## Objectives
 
 ### Objective 1: Build a trustworthy security system for all connections and personal information
 Key Result 1: Build a security framework to prevent unauthorized access
