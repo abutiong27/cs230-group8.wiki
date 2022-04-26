@@ -4,8 +4,11 @@ Here at MyView, we respect all our employee decisions. MyView’s culture is to 
 The core values of MyView:
 
 a. Passion
+
 b. Adaptability
+
 c. Personality
+
 d. Authenticity
 
 
