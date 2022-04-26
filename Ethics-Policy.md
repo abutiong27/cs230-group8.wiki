@@ -1,18 +1,18 @@
 # Core Items
 
-**Transparency & Openness**
+## Transparency & Openness
 * As a company that strives to protect people’s privacy, we want to be fully open about our service. We will be transparent about the methods by which we store and use users’ data, as well as notify them about any possible outages or urgent problems within the MyView system. In addition, we will ensure the safety of people’s personal data by being clear about how it is being protected.
 
-**Guarantee Effectiveness and Simplicity**
+## Guarantee Effectiveness and Simplicity
 * We will create a system that people can easily use and understand, while also being as effective and efficient as possible when it comes to limiting data visibility.
 
-**Feedback Opportunities**
+## Feedback Opportunities
 * User feedback is vital to the development and effectiveness of MyView. We will allow users and other important parties to provide helpful and useful feedback, which the team will use to improve our product even further.
 
 # Board
 <img src="https://github.com/abutiong27/cs230-group8/blob/main/wiki_images/arlo_gilbert.jpg" width="208" height="291" />
 
-**Arlo Gilbert** [(LinkedIn)](https://www.linkedin.com/in/arlogilbert/)
+## Arlo Gilbert [(LinkedIn)](https://www.linkedin.com/in/arlogilbert/)
 
 _CEO & Founder of Osano_
 
@@ -22,7 +22,7 @@ Arlo Gilbert has served as a member of MyView’s board of directors since its e
 
 <img src="https://github.com/abutiong27/cs230-group8/blob/main/wiki_images/edna_conway2.jpg" width="208" height="291" />
 
-**Edna Conway** [(LinkedIn)](https://www.linkedin.com/in/ednaconway)
+## Edna Conway [(LinkedIn)](https://www.linkedin.com/in/ednaconway)
 
 _Vice President, Security & Risk Officer, Azure Hardware Systems & Infrastructure at Microsoft_
 
@@ -32,7 +32,7 @@ Edna Conway has served as a member of MyView’s board of directors since its es
 
 <img src="https://github.com/abutiong27/cs230-group8/blob/main/wiki_images/katharina_koerner.jpg" width="208" height="291" />
 
-**Katharina Koerner** [(LinkedIn)](https://www.linkedin.com/in/katharina-koerner-7311b2105)
+## Katharina Koerner [(LinkedIn)](https://www.linkedin.com/in/katharina-koerner-7311b2105)
 
 _Senior Fellow for Privacy Engineering at IAPP (International Association of Privacy Professionals)_
 
