@@ -12,7 +12,7 @@
 # Board
 <img src="https://github.com/abutiong27/cs230-group8/blob/main/wiki_images/arlo_gilbert.jpg" width="208" height="291" />
 
-## Arlo Gilbert [(LinkedIn)](https://www.linkedin.com/in/arlogilbert/)
+## [Arlo Gilbert](https://www.linkedin.com/in/arlogilbert/)
 
 _CEO & Founder of Osano_
 
@@ -22,7 +22,7 @@ Arlo Gilbert has served as a member of MyView’s board of directors since its e
 
 <img src="https://github.com/abutiong27/cs230-group8/blob/main/wiki_images/edna_conway2.jpg" width="208" height="291" />
 
-## Edna Conway [(LinkedIn)](https://www.linkedin.com/in/ednaconway)
+## [Edna Conway](https://www.linkedin.com/in/ednaconway)
 
 _Vice President, Security & Risk Officer, Azure Hardware Systems & Infrastructure at Microsoft_
 
@@ -32,7 +32,7 @@ Edna Conway has served as a member of MyView’s board of directors since its es
 
 <img src="https://github.com/abutiong27/cs230-group8/blob/main/wiki_images/katharina_koerner.jpg" width="208" height="291" />
 
-## Katharina Koerner [(LinkedIn)](https://www.linkedin.com/in/katharina-koerner-7311b2105)
+## [Katharina Koerner](https://www.linkedin.com/in/katharina-koerner-7311b2105)
 
 _Senior Fellow for Privacy Engineering at IAPP (International Association of Privacy Professionals)_
 
