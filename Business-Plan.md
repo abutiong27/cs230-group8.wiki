@@ -7,7 +7,7 @@
 
 
 # Vision Statement
-To be the simplest, most effective safeguard for your online privacy
+To be your simplest, most effective safeguard for your online privacy
 
 
 # External Opportunities
