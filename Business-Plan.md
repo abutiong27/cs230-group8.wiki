@@ -10,6 +10,9 @@
 To be your simplest, most effective safeguard for your online privacy
 
 
+# Why?
+In a time of easily exchanged information and numerous social media platforms, society would benefit most from access to and control of their information as a whole, in one organized, easily accessible, secure place.
+
 ## _Inspiration_
 _Our case study of ClearView AI v. ACLU_
 
