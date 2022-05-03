@@ -10,7 +10,7 @@
 To be your simplest, most effective safeguard for your online privacy
 
 
-#Inspired by our case study of ClearView AI v. ACLU
+# Inspired by our case study of ClearView AI v. ACLU
 
 
 # External Opportunities
