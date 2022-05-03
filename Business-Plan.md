@@ -12,6 +12,7 @@ To be your simplest, most effective safeguard for your online privacy
 
 #Inspired by our case study of ClearView AI v. ACLU
 
+
 # External Opportunities
 We intend to connect with web-connected security cameras, giving a combination of both real-life and online security. Or we can work with trusted VPN clients such as ExpressVPN and ProtonVPN to ensure our privacy stays private.
 
