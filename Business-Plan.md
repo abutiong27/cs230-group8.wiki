@@ -83,5 +83,7 @@ Emphasizing the absolute importance of being clear and open to users while being
 * **Key Result #2:** Develop an effective and strategic yearly hiring plan based on profits and projections
 * **Key Result #3:** Be able to hire 10 employees to maintain safety, update personal  information, and upgrade the system
 
+We would measure our success by how many people are subscribed to our product, and the second way we can measure success is the satisfaction of our users. The product that we wish to produce is similar yet different from others because it shows how open our company is and it lets the user feel safe to use. Many people feel very sketchy when trying something new, and we want them to feel like it is normal to use this app and even give good reviews to friends. 
+
 # A Comparative Case
 Along a similar vein, LifeLock Inc., a U.S. identity theft protection company owned by Symantec, offers its clients credit identity protection. In its advertising, it consistently makes promises and guarantees that are not feasible and inaccurate, causing a lawsuit to be filed against them [(link)](https://medium.com/golden-data/case-study-lifelock-100m-fine-3d951dce2e30). This further supports our drive to be as transparent and clear with all of our clients regarding what is gathered, how it is managed, and when it is accessed and used. 
