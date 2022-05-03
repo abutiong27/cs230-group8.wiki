@@ -5,21 +5,17 @@
 
 ### "The clearest view is yours."
 
-
 # Vision Statement
-To be your simplest, most effective safeguard for your online privacy
-
-
-# Why?
-In a time of easily exchanged information and numerous social media platforms, society would benefit most from access to and control of their information as a whole, in one organized, easily accessible, secure place.
+Our goal is to be your simplest and most effective safeguard for your online privacy
 
 # Inspiration
-Our case study of ClearView AI v. ACLU
+Our case study on ClearView AI v. ACLU inspired and motivated us to pursue this company idea
 
-
-# External Opportunities
+# Mission
 We intend to connect with web-connected security cameras, giving a combination of both real-life and online security. Or we can work with trusted VPN clients such as ExpressVPN and ProtonVPN to ensure our privacy stays private.
 
+# Value to society
+In a time of easily exchanged information and numerous social media platforms, society would benefit most from access to and control of their information as a whole, in one organized, easily accessible, secure place.
 
 # Team
 
